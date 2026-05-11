@@ -1,0 +1,116 @@
+{
+  "companyName": "武汉星竞威武文体发展有限公司",
+  "shortName": "星竞威武",
+  "summary": "华中地区头部电竞俱乐部运营公司，旗下拥有eStarPro王者荣耀战队等顶级电竞资产，是中国电竞行业头部俱乐部运营企业，主营电竞战队运营、赛事参与、商业化开发等业务。",
+  "industry": "文化体育",
+  "subIndustry": "电子竞技",
+  "scale": "中型企业",
+  "mainBusiness": "电竞战队运营与管理、赛事参与、电竞内容制作与分发、商业赞助与品牌合作、电竞教育培训",
+  "products": [
+    {
+      "name": "eStarPro战队运营",
+      "description": "顶级王者荣耀职业战队运营管理，参与KPL联赛，提供选手训练、赛事参与、粉丝互动等综合服务"
+    },
+    {
+      "name": "电竞赛事服务",
+      "description": "承办和参与各类电竞赛事活动，包括赛事策划、执行、直播支持等"
+    },
+    {
+      "name": "电竞内容制作",
+      "description": "电竞相关视频内容、直播节目、选手纪录片等多媒体内容生产"
+    },
+    {
+      "name": "商业赞助对接",
+      "description": "为品牌方提供电竞营销解决方案，连接赞助商与电竞资源"
+    }
+  ],
+  "targetCustomers": [
+    "电竞游戏厂商（如腾讯天美工作室）",
+    "品牌赞助商（快消品、3C电子、汽车等）",
+    "电竞粉丝群体（18-35岁年轻用户）",
+    "直播平台（斗鱼、虎牙、B站）",
+    "电竞培训机构和高校"
+  ],
+  "businessModel": "B2B+B2C混合模式，通过战队竞技成绩获取联赛分成和奖金，赞助商冠名和植入获取收入，内容授权和直播分成，选手转会交易，衍生品销售",
+  "rating": "A-",
+  "tags": ["电竞俱乐部", "KPL联赛", "王者荣耀", "eStarPro", "武汉电竞", "头部俱乐部", "文体公司", "粉丝经济"],
+  "website": null,
+  "slogan": null,
+  "isListed": false,
+  "stockCode": null,
+  "revenueScale": null,
+  "registration": {
+    "registeredName": "武汉星竞威武文体发展有限公司",
+    "registeredCapital": null,
+    "paidCapital": null,
+    "establishedDate": null,
+    "legalRepresentative": null,
+    "businessStatus": null,
+    "shareholders": [],
+    "branchCount": null,
+    "interpretation": "公司名称显示为文体发展类公司，符合电竞俱乐部作为文体产业的定位。星竞威武与eStar有直接关联，在华中地区电竞圈具有较高知名度。",
+    "organizationType": "民营企业",
+    "keyFindings": ["与eStar电竞品牌强关联", "注册地为武汉，服务华中电竞市场", "定位为文体公司而非纯科技公司"]
+  },
+  "organization": {
+    "type": "扁平化管理+项目制",
+    "decisionChain": "老板/创始人→CEO/总经理→战队管理/商务运营/内容制作等部门负责人",
+    "keyPersons": [
+      { "name": "孙立伟", "title": "创始人/董事长" }
+    ],
+    "salesStrategy": "依托战队成绩和粉丝基础吸引赞助商，重视与游戏厂商关系维护，通过赛事曝光和内容营销获取商业价值"
+  },
+  "timing": {
+    "phase": "成长期向成熟期过渡",
+    "analysisBasis": ["电竞行业整体处于快速增长期，KPL联赛商业化程度较高", "星竞威武已建立稳定的战队和粉丝基础，具备一定品牌影响力", "电竞入亚等事件推动行业规范化发展，带来更多商业机会"],
+    "entryStrategy": "以赛事合作为切入点，提供选手训练数据管理、粉丝运营系统、商业化工具等数字化服务",
+    "urgency": "中等，需等待合适契机如赞助合同到期或内部管理升级需求"
+  },
+  "hiring": {
+    "keySignals": ["招聘选手、教练、运营、市场类岗位", "可能招聘内容创作、视频制作人才", "行政和管理岗位需求较少"]
+  },
+  "competition": {
+    "industryRank": "KPL头部俱乐部",
+    "marketShare": "KPL联赛8-12支顶级战队之一",
+    "mainCompetitors": ["上海EDG.M（超竞集团）", "成都AG超玩会", "重庆狼队", "广州TTG", "深圳DYG"],
+    "knownClients": ["腾讯游戏/天美工作室（KPL联赛主办方）", "斗鱼直播", "虎牙直播", "哔哩哔哩电竞"]
+  },
+  "riskAndPolicy": {
+    "legal": {
+      "lawsuitCount": null,
+      "executedPerson": false,
+      "dishonestPerson": false,
+      "businessAnomalies": [],
+      "equityFreeze": false
+    },
+    "policy": {
+      "isSpecializedSME": false,
+      "smeLevel": "",
+      "isHighTech": false,
+      "digitalTransformation": false,
+      "esgGreen": false
+    }
+  },
+  "painPoints": [
+    { "area": "赛事管理", "description": "多赛事并行时赛程协调复杂，选手训练、比赛、活动的排程依赖人工管理，缺乏统一的信息化平台。赛程冲突、训练计划与比赛安排的协调效率低下。", "severity": "高" },
+    { "area": "粉丝运营", "description": "粉丝数据分散在微博、超话、直播平台等多个渠道，无法形成统一的用户画像。粉丝社群运营、会员管理、活动推广缺乏系统化工具，转化率低。", "severity": "中" },
+    { "area": "选手管理", "description": "选手档案、合同、转会信息、薪资管理等依赖Excel或纸质文档。选手合同版本多、管理混乱，续约、转会等关键节点的跟踪提醒不及时。", "severity": "高" },
+    { "area": "内容运营", "description": "视频内容生产流程不透明，素材版权归属不清晰。选手训练素材、比赛录像、活动花絮等内容资产分散管理，版权保护和二次利用困难。", "severity": "中" },
+    { "area": "商业化/回款", "description": "赞助商合同执行跟踪、曝光数据统计、回款节点管理缺乏系统化工具。赞助权益交付与确认依赖人工核对，容易产生纠纷。", "severity": "中" }
+  ],
+  "opportunities": [
+    { "area": "粉丝平台/会员系统", "description": "建设统一的粉丝平台，整合各渠道粉丝数据，实现会员分级管理、专属权益、线上线下活动联动，提升粉丝粘性和商业转化。", "likelihood": "高" },
+    { "area": "选手管理系统/合同管理", "description": "开发选手全生命周期管理系统，包含档案管理、合同管理、薪资管理、转会流程、训练数据记录等功能，提升选手管理效率。", "likelihood": "高" },
+    { "area": "内容管理平台/版权系统", "description": "建立内容资产管理系统，实现素材统一存储、版权确权、授权管理、二次创作支持等，便于内容商业化运营。", "likelihood": "中" }
+  ],
+  "analysisPath": "B",
+  "confidence": 0.65,
+  "metadata": {
+    "createdAt": "2026-05-11",
+    "updatedAt": "2026-05-11",
+    "createdBy": "AI",
+    "version": "1.0",
+    "sources": [],
+    "confidence": 0.65
+  }
+}
